@@ -2,3 +2,4 @@
 - [Cloning](https://github.com/GodotNuts/GodotServer-Docker/wiki/cloning)
 - [Easy Mehtod](https://github.com/GodotNuts/GodotServer-Docker/wiki/easy-method)
 - [Manual Method](https://github.com/GodotNuts/GodotServer-Docker/wiki/manual-method)
+- [Step by Step Guide](https://github.com/GodotNuts/GodotServer-Docker/wiki/step-by-step)
